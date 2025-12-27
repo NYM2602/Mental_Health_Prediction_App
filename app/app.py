@@ -68,6 +68,10 @@ if st.button("Predict"):
     }
 
     st.session_state["go_to_chat"] = True
+    st.session_state["last_screen_time"] = screen_time
+    st.session_state["last_social_media"] = social_media
+    st.session_state["last_sleep_hours"] = sleep_hours
+
     
 if st.session_state.get("go_to_chat", False):
     if st.button("💬 Get Advice from Chatbot"):
